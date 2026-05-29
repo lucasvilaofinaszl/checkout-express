@@ -6,7 +6,7 @@ function calcularCompra() {
 
     let valorOriginal = Number(valorElemento.value);
     let cupomDigitado = cupomElemento.value;
-
+p
     // =================================================================
     // Complete os códigos a seguir com o que é pedido
     // =================================================================
